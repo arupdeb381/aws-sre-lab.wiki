@@ -1,0 +1,121 @@
+✅ SRE Learning Path – Key Terms (Simple List)
+
+🔹 1. Core Fundamentals (Start Here)
+
+SRE (Site Reliability Engineering) 
+
+Reliability
+Availability
+Scalability
+Performance
+
+
+🔹 2. Service Level Metrics (VERY IMPORTANT 🔥)
+
+SLI (Service Level Indicator)
+SLO (Service Level Objective)
+SLA (Service Level Agreement)
+Error Budget
+Burn Rate
+
+
+🔹 3. System Metrics (SLIs)
+
+Latency
+Throughput
+Error Rate
+Availability %
+
+
+🔹 4. Monitoring & Observability
+
+Monitoring
+Observability
+Metrics
+Logs
+Traces
+Golden Signals (Latency, Traffic, Errors, Saturation)
+
+
+🔹 5. Incident Management
+
+Incident
+Incident Severity (Sev1, Sev2…)
+On-call
+Pager / Alerting
+Escalation Policy
+Runbook
+Playbook
+Postmortem (Blameless)
+RCA (Root Cause Analysis)
+Alert Fatigue
+
+
+🔹 6. Reliability Metrics
+
+MTTR (Mean Time to Repair)
+MTBF (Mean Time Between Failures)
+MTTD (Mean Time to Detect)
+
+
+🔹 7. Deployment & Releases
+
+Canary Deployment
+Blue-Green Deployment
+Rolling Update
+Rollback
+Feature Flags
+
+
+🔹 8. Infrastructure & Architecture
+
+High Availability (HA)
+Load Balancing
+Failover
+Redundancy
+Distributed Systems
+Microservices
+
+
+🔹 9. Automation & SRE Culture
+
+Toil
+Automation
+Infrastructure as Code (IaC)
+CI/CD
+Release Engineering
+
+
+🔹 10. Capacity & Performance
+
+Capacity Planning
+Auto Scaling
+Throttling
+Rate Limiting
+Saturation
+
+
+🔹 11. Resilience & Testing
+
+Chaos Engineering
+Fault Injection
+Circuit Breaker
+Retry Mechanism
+Backoff Strategy
+
+
+🔹 12. DR (Disaster Recovery)
+
+Backup
+Restore
+RTO (Recovery Time Objective)
+RPO (Recovery Point Objective)
+
+
+🧠 How to Use This (Study Plan)
+👉 Week-wise:
+
+Week 1 → Fundamentals + SLI/SLO/SLA
+Week 2 → Monitoring + Incident Management
+Week 3 → Deployment + Architecture
+Week 4 → Advanced (Automation, DR, Chaos)
