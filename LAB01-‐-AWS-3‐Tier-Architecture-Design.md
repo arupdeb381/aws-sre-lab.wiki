@@ -68,9 +68,13 @@
 
 <div class="___i31lg00 f10pi13n f14t3ns0 f1nbblvp fat0sn4 f1ov4xf1 fekwl8i f1lmfglv f1oz7aqm f1abmfm4 f1w619qj f16h0jq8">
 Tier | Subnet Type | AZ1 | AZ2
+
 -- | -- | -- | --
+
 Public | ALB + Bastion | 10.0.1.0/24 | 10.0.2.0/24
+
 Private-App | WordPress EC2 | 10.0.3.0/24 | 10.0.4.0/24
+
 Private-DB | RDS | 10.0.5.0/24 | 10.0.6.0/24
 
 </div>
