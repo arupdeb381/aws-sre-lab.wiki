@@ -1,17 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html contenteditable="false"><head><style>
-a {
-    text-decoration: none;
-    color: #464feb;
-}
-tr th, tr td {
-    border: 1px solid #e6e6e6;
-}
-tr th {
-    background-color: #f5f5f5;
-}
-</style></head><tbody contenteditable="false"><tr><td style="vertical-align:top"><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h1>✅ 🏗️ AWS 3-Tier Architecture Design (Advanced Lab)</h1>
+</head><tbody contenteditable="false"><tr><td style="vertical-align:top"><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h1>✅ 🏗️ AWS 3-Tier Architecture Design (Advanced Lab)</h1>
 <h2>🔷 ✅ High-Level Components</h2>
 <h3>1. <strong>Public Tier (Internet Facing)</strong></h3>
 <ul>
